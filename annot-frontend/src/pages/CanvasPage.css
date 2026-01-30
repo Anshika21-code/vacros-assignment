@@ -14,6 +14,21 @@
   border-right: 1px solid #222;
 }
 
+/* 🔥 NEW: center canvas */
+.canvas-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+}
+
+.canvas-stage {
+  background: #000;
+}
+
+
+
 .tool {
   width: 36px;
   height: 36px;
@@ -32,6 +47,4 @@
   color: #38bdf8;
 }
 
-.canvas-stage {
-  background: #000;
-}
+
